@@ -1,6 +1,6 @@
 # smart_steganography
 
-A new Flutter project.
+In this project, I developed a practical image steganography system where a lightweight deep learning model identifies safe regions in an image, and a controlled LSB method embeds data securely with minimal visual distortion.
 
 ## Getting Started
 
